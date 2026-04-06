@@ -69,7 +69,6 @@ class UniversalArray{
         return min;
     }
 
-
     public int max(){
 
         int max = arrayUniv[0];
@@ -95,6 +94,7 @@ class UniversalArray{
     //7. Ստեղծել bubleSort և selectionSort, mergeSort ֆունկցիաները,որոնք կսորտավորեն զանգվածը։
 
     public void swap(int i, int j){
+        
         int temp = arrayUniv[i];
         arrayUniv[i] = arrayUniv[j];
         arrayUniv[j] = temp;
@@ -191,8 +191,6 @@ class UniversalArray{
         merge(a, m, c);
 
     }
-
-
 
     //8.Ստեղծել ֆունկցիա, որը ստուգում է թե արդյոք տրված էլեմենտը պատկանում է զանգվածին։
 
@@ -301,11 +299,13 @@ class UniversalArray{
     }
 
     public static void printArrayList(UniversalArray []list){
+
         for(int i = 0; i < list.length; ++i){
             System.out.print(i + ": ");
             list[i].printArray();
             System.out.println();
         }
+
     }
 
 
@@ -368,6 +368,7 @@ class UniversalArray{
         obj.deleteElement().printArray();
 
         System.out.println();
+        
         for(int i = 0; i < 7; ++i){
             obj.addElement(rand.nextInt(6, 7 + 1));
         }
@@ -394,6 +395,5 @@ class UniversalArray{
 
 
     }
-
 
 }
