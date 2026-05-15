@@ -1,0 +1,17 @@
+
+14. (a) State the relationship between Client and Room. [1]
+Client uses variables of type Room making it dependent on room
+
+(c) Outline one advantage of using a class to represent the dates. [2]
+you can refer to each variables of the class seperately wether if you had dates as a single variable that wouldnt be possible
+
+15. (b) With reference to the objects, methods and parameters, describe the process of
+allocating rooms when a tour group called “Happy Travellers” arrives at the hotel and is
+allocated 15 rooms, each of which has two beds. [6]
+
+Happy Travellers is gonna be an object of class Groups with each person in the group being an object of class GClent, 
+the object happy travelers is initialized with a name obv and a number indicating the number of members in the group
+calling the findRooms func would show all the rooms available wich have 2 beds, would have to be called to allocate each member to an appropriate room
+after adding a member to a room the status(boolean var empty) should be changed to false
+each room that the members are assigned to has a room number and all those numbers can be stored in an allRooms array
+
