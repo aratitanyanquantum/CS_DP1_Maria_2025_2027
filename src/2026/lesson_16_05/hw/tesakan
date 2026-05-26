@@ -1,0 +1,19 @@
+
+14
+a - aggregation
+b - POSsystem -> POSline -> Cart
+c - name of an element
+d - a class is the blueprint for an object where as an instantiation is the actual creation of the object
+from the UML diagram Cart is a class, each element of Line is an object of that class
+e - Cart[] line = new Cart[20];
+
+15
+a - inheretance is a core concept in oop where the child class posseses all the proprities of the parent class
+b - all the diferent check outs can be inhereted from the base one so there would be no need to rewrite repeating proprities
+c - more efficient since classes dont have to be rewritten, less error possibility.
+d - check out and line seperated as 2 dif classes 
+e - dif time zones, dif languages 
+
+16
+a - cz each check-out is either open or closed, boolean is the least memory consuming variable type
+b -
