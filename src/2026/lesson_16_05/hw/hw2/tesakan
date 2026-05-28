@@ -1,0 +1,36 @@
+
+14
+a - the school offers 16 different types of trips
+b - method name, parametrs
+c - data of each class if private is limited to it soley so to make it accesible to other classes we write
+getter settor methods, the methods are publuc making them accesible from outside the class while the fields keep being private
+d - if (placesFilled >= 10) isRunning = true;
+f - a student could be assigned ot a trip that ends up having less then 10 members therefore not run, 
+the students assign to that trip would have to be reassigned, a student could change preference for different reasons
+15
+a - the student cass would need another field to hold the friends info(id number)
+b - it would have to check for 2 available places instead of one so the cond would be 
+if((allTrips[s.getPrefList(i) - 1]).getPlacesFilled() < 23), it would have to assign the trip to both the students
+as well as add both the students to the trip
+16
+a
+iii - More efficient, removes unnececessary code repeatitions, easier to modify, easy to debug
+iv - when each objectis more independent its more customizable, each object can be easily modified and set to whichever attributes it requires
+b - easier to debug, more efficient, more orgonized
+17
+c - 3 -> 11 -> 2 -> 5
+swap 11 and 2
+temp1 = 3.next
+3.next = 2
+temp2 = 2.next
+2.next = 11
+11.next = temp2
+18
+a 
+i - since the stack is filled first to last with submition dates and stacks operate with a first in last out principal
+itd be unfair to students who submitted first since they have to wait the longest to be sorted, a queue uses a first in first out principal solving that issue
+ii - a queue is more difficult to modify if a student needs to cancel their sumbmission for some reason
+
+b
+i - get the name of all the students assigned to trips that aren't running and store them in aList
+iii - cleaner, easier to read and understand if somone else needs to work on the code they'll understand it
