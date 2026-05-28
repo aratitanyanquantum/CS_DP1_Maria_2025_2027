@@ -1,0 +1,70 @@
+
+15. 
+
+Whenever a Payment object is instantiated, the variables fiCount and diCount 
+are initialized to 0 through the code in the constructor.
+
+(a) Outline an alternative method of initializing these variables that would not require the
+use of the code in the constructor. [2]
+
+initializing those fields in the class upon creation
+
+(b) State the implication of the use of the term static in the Payment class. [2]
+
+its used when making the tax variables as the tax is the same for all objects.
+
+(c) With reference to two examples from the classes on page 14, explain the benefits
+gained by the use of different data types. [4]
+
+using arrays allows to store data more effeciently, using double instead of int widens the range of values
+
+(d) Describe the purpose of the following statement: [3]
+private FoodItem[] fi = new FoodItem[100];
+
+creates an array of objects of the class FoodItem with a maximum capacity of 100, 
+its private meaning it cant be accesed or modyfied outside the class.
+
+16.
+
+(a) State the output after this code is executed. [3]
+
+2
+0.2
+d103 
+
+(b) Construct statements, in code, that will print out the following:
+    (i) The number of drink items ordered by table 40. [1]
+        System.out.println(tables[40].getDiCount());
+    (ii) The item code of the third food item ordered by table 2. [1]
+        System.out.println(tables[2].getFi(2).getItemCode())
+
+17.
+
+(b) By making reference to any of the above classes, describe two benefits that a
+programming team would gain from the use of encapsulation. [6]
+
+Protects values, making private fields like fopr example in any field of the class
+payment cant be accesed or modyfied outside the class without using getter setters 
+also names in dif classes can be the same w/o causing issues like in fooditem and drinkItem 
+they have the same fields but since they are private it doesnt clash and both can be 
+accesed thru the getters easily
+
+(c) Explain how inheritance could be used as a tool to both improve the clarity of the
+design and to reduce the amount of code that needs to be written. [4]
+
+so the item class can be used as a base class, actually it wouldve been better if it had 
+been done like that here 2 cz foodItem nd drinkItem have the same fields, rewriting them
+is unnesecary extra code, any product thats being soled by the company can be classified
+as an item and inheret from that class, while overriding nessecary methods
+
+18. 
+
+The programming team have decided to replace the array of Item objects (pl) and the
+array of Payment objects (tables) with either a linked list or an ArrayList.
+
+(a) Outline one benefit that the use of either of these choices will have over the original
+array structures. [2]
+
+linked lists are a dynamic structure so size can be easily modified at any point where as
+with arrays we assume a mac amount which if exceeded would cause problems, even if its less 
+then array size extra space will be wasted while llinked lists optimize storage usage
